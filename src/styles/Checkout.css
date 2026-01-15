@@ -1,0 +1,158 @@
+.checkout-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.checkout-content {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  max-width: 600px;
+  width: 100%;
+  padding: 40px;
+}
+
+.checkout-content h1 {
+  color: #333;
+  margin: 0 0 10px 0;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.table-number {
+  text-align: center;
+  color: #667eea;
+  font-weight: 600;
+  margin: 0 0 30px 0;
+  font-size: 1.2rem;
+}
+
+.order-details {
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 30px 0;
+}
+
+.items-section h2 {
+  color: #333;
+  margin: 0 0 20px 0;
+  font-size: 1.2rem;
+}
+
+.items-list {
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.checkout-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.checkout-item:last-child {
+  border-bottom: none;
+}
+
+.item-name-qty {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item-name {
+  color: #333;
+  font-weight: 500;
+}
+
+.quantity {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.item-total {
+  color: #667eea;
+  font-weight: 600;
+  min-width: 80px;
+  text-align: right;
+}
+
+.billing-section {
+  margin-top: 10px;
+}
+
+.billing-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  color: #666;
+  font-size: 1rem;
+}
+
+.billing-row.total {
+  border-top: 2px solid #ddd;
+  padding-top: 12px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.checkout-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.edit-button,
+.complete-button {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.edit-button {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.edit-button:hover {
+  background: #ddd;
+  transform: translateY(-2px);
+}
+
+.complete-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.complete-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(102, 126, 234, 0.4);
+}
+
+.complete-button:active {
+  transform: translateY(0);
+}
+.error-message {
+  color: #e74c3c;
+  background: #fadbd8;
+  padding: 12px;
+  border-radius: 5px;
+  margin-top: 15px;
+  text-align: center;
+  font-weight: 500;
+}
